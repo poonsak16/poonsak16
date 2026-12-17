@@ -11,7 +11,7 @@
 > status: ready to create something awesome 🚀
 ```
 
-นักศึกษา IT ที่สนุกกับการเขียนโค้ด แก้ปัญหา และเล่นเกมในเวลาว่าง
+An IT student who enjoys coding, solving problems, and gaming in my free time.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=poonsak-r&color=blueviolet&style=flat-square)
 
@@ -19,22 +19,22 @@
 
 ---
 
-## 🧑‍💻 เกี่ยวกับผม
+## 🧑‍💻 About Me
 
-สวัสดีครับ ผม **Poonsak R.** เป็นนักศึกษาด้านเทคโนโลยีสารสนเทศที่สนใจการพัฒนาซอฟต์แวร์และการนำเทคโนโลยีมาแก้ปัญหาในชีวิตประจำวัน
+Hello! I'm **Poonsak R.**, an Information Technology student interested in software development and using technology to solve everyday problems.
 
-ผมกำลังพัฒนาความรู้ผ่านการเรียน การศึกษาด้วยตนเอง และการสร้างโปรเจกต์ขนาดเล็ก โดยให้ความสำคัญกับการเขียนโค้ดอย่างเป็นระบบ การเรียนรู้จากข้อผิดพลาด และการพัฒนาตัวเองอย่างต่อเนื่อง
+I am developing my knowledge through coursework, self-learning, and building small projects. I focus on writing organized code, learning from mistakes, and continuously improving myself.
 
-นอกจากการเขียนโปรแกรมแล้ว ผมยังชอบเล่นเกม เพราะเกมช่วยฝึกการคิดวิเคราะห์ การวางแผน การแก้ปัญหา และการทำงานเป็นทีม 🎯
+Besides coding, I enjoy gaming because games help develop analytical thinking, planning, problem-solving, and teamwork skills 🎯
 
 ## ⚡ Skill Tree
 
-| หมวดหมู่ | ทักษะ / เทคโนโลยี |
+| Category | Skills / Technologies |
 | --- | --- |
 | 💻 Programming | HTML · CSS · JavaScript · Python |
 | 🌐 Frontend | HTML5 · CSS3 · Responsive Design |
-| ⚙️ Backend | Pythonพื้นฐาน · REST API แนวคิดเบื้องต้น |
-| 🗄️ Database | SQL แนวคิดพื้นฐาน |
+| ⚙️ Backend | Python fundamentals · Basic REST API concepts |
+| 🗄️ Database | Basic SQL concepts |
 | 🧰 Tools | Git · GitHub · Visual Studio Code |
 | 🧠 Soft Skills | Problem Solving · Teamwork · Self-learning |
 
@@ -42,7 +42,7 @@
 
 ### 🕹️ Personal Profile README
 
-โปรเจกต์สำหรับนำเสนอข้อมูลส่วนตัว ทักษะ ความสนใจ และผลงานบน GitHub ในรูปแบบที่อ่านง่ายและเป็นเอกลักษณ์
+A personal profile project for presenting my information, skills, interests, and projects on GitHub in an organized and unique way.
 
 ```text
 Role        : Designer & Developer
@@ -50,13 +50,13 @@ Tech Stack  : Markdown · GitHub
 Status      : Completed
 ```
 
-- ออกแบบโครงสร้างโปรไฟล์ให้เป็นระเบียบและดูน่าสนใจ
-- ฝึกการใช้งาน Markdown และการจัดการไฟล์ผ่าน GitHub
-- [🔗 ดู Repository](https://github.com/poonsak-r/poonsak-r)
+- Designed a structured and engaging GitHub profile
+- Practiced using Markdown and managing files with GitHub
+- [🔗 View Repository](https://github.com/poonsak-r/poonsak-r)
 
 ### 🎮 Programming Practice Projects
 
-โปรเจกต์ฝึกเขียนโปรแกรมขนาดเล็กเพื่อพัฒนาความเข้าใจด้านตรรกะ การรับข้อมูล การประมวลผล และการแสดงผลลัพธ์
+Small programming projects created to improve my understanding of logic, input handling, processing, and output display.
 
 ```text
 Role        : Developer
@@ -64,34 +64,34 @@ Tech Stack  : Python · JavaScript
 Status      : In progress
 ```
 
-- ฝึกการเขียนโปรแกรมด้วยฟังก์ชัน เงื่อนไข และลูป
-- ฝึกการแก้โจทย์และแบ่งปัญหาออกเป็นขั้นตอน
-- พัฒนาความเข้าใจพื้นฐานที่สามารถต่อยอดไปสู่โปรเจกต์ขนาดใหญ่ได้
+- Practiced programming with functions, conditions, and loops
+- Improved problem-solving by breaking problems into smaller steps
+- Built a strong foundation for developing larger projects
 
 ## 🎮 Gaming Zone
 
-| รายการ | ข้อมูล |
+| Item | Details |
 | --- | --- |
-| งานอดิเรก | เล่นเกมและติดตามเทคโนโลยีใหม่ ๆ |
-| แนวเกมที่ชอบ | Action · Adventure · Strategy |
-| Gaming Style | เล่นเพื่อความสนุกและฝึกการวางแผน |
-| เป้าหมาย | สนุกกับเกมและพัฒนาทักษะไปพร้อมกัน |
+| Hobbies | Gaming and keeping up with new technologies |
+| Favorite Genres | Action · Adventure · Strategy |
+| Gaming Style | Playing for fun while practicing strategic thinking |
+| Goal | Enjoy gaming and improve my skills along the way |
 
-> 🎯 เป้าหมายในเกม: เล่นให้สนุก | เป้าหมายในการเขียนโค้ด: ทำให้ดีขึ้นทุกวัน
+> 🎯 Gaming goal: Have fun | Coding goal: Get better every day
 
 ## 🧠 Currently Leveling Up
 
-- พัฒนาทักษะ HTML, CSS และ JavaScript
-- ฝึกใช้งาน Git และ GitHub ให้คล่องมากขึ้น
-- เรียนรู้การสร้างเว็บไซต์ที่ใช้งานง่ายและรองรับอุปกรณ์หลายขนาด
-- ฝึกสร้างโปรเจกต์ที่สามารถนำไปใช้งานได้จริง
+- Improving my HTML, CSS, and JavaScript skills
+- Practicing Git and GitHub more effectively
+- Learning to build user-friendly and responsive websites
+- Creating projects that can be used in real-world situations
 
 ## 🏆 Goals
 
-- สร้างโปรเจกต์ส่วนตัวที่มีประโยชน์และสามารถนำเสนอได้
-- พัฒนาทักษะการเขียนโปรแกรมอย่างต่อเนื่อง
-- เรียนรู้เทคโนโลยีใหม่ ๆ และนำมาประยุกต์ใช้กับโปรเจกต์
-- เติบโตเป็นนักพัฒนาซอฟต์แวร์ที่สามารถสร้างผลงานคุณภาพได้
+- Build useful personal projects that I can showcase
+- Continuously improve my programming skills
+- Learn new technologies and apply them to my projects
+- Grow into a software developer who can create high-quality work
 
 ## 📊 GitHub Stats
 
